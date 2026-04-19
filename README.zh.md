@@ -1,4 +1,4 @@
-# domainsgraph
+# Domainsgraph
 
 [English README](README.md)
 
