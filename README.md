@@ -1,4 +1,4 @@
-# domainsgraph
+# Domainsgraph
 
 Source repository: [https://github.com/yanlw741/domainsgraph](https://github.com/yanlw741/domainsgraph).
 
