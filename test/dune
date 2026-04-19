@@ -1,0 +1,36 @@
+(test
+ (name test_dict)
+ (libraries domainsgraph)
+ (modules test_dict)) 
+
+(test
+  (name test_pool)
+  (libraries domainsgraph)) 
+
+(test
+  (name test_domainsgraph)
+  (libraries domainsgraph))    
+  
+(test
+  (name test_performence)
+  (libraries domainslib domainsgraph))
+
+(test
+  (name fib_par)
+  (libraries domainslib)) 
+
+(test
+  (name test_example)
+  (libraries domainsgraph))   
+
+(test
+  (name demo)
+  (libraries domainsgraph)) 
+
+(test
+  (name type_safety)
+  (libraries domainsgraph)) 
+
+(env 
+ (dev 
+  (flags (:standard -warn-error -A))))  

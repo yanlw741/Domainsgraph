@@ -1,0 +1,4 @@
+(executables
+ (names basic_dag branch group loop incremental)
+ (libraries domainsgraph)
+ (modes exe))

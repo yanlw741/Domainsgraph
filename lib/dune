@@ -1,0 +1,8 @@
+(library
+ (name domainsgraph)
+ (public_name domainsgraph)
+ (libraries saturn domain-local-await))
+ 
+(env
+  (dev
+    (flags (:standard -warn-error -A)))) 

@@ -1,0 +1,28 @@
+# Dune build directory
+_build/
+bin/
+benchmarks/
+test/cal_slack.ml
+
+
+# IDE settings
+.vscode/
+.idea/
+
+# OCaml generated files
+*.byte
+*.native
+*.o
+*.a
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmi
+*.cmt
+*.cmti
+*.annot
+
+# Dune specific
+.dune/
+benchmarks/
